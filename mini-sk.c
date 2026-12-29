@@ -814,7 +814,7 @@ literal eval_two_lits(atom curr) __z88dk_fastcall
     other_lit = IS_LIT(reduced_lhs) ? ATOM_TO_LIT(reduced_lhs) : 0;
     {
 	atom reduced_rhs = reduce(NODE_ARG(curr));
-	NODE_ARG(curr) = reduced_lhs;
+	NODE_ARG(curr) = reduced_rhs;
 	return  IS_LIT(reduced_rhs) ? ATOM_TO_LIT(reduced_rhs) : 0;
     }
     /* return (((uint32_t) lhs_lit) << 16) | rhs_lit; */
